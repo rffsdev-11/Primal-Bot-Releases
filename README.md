@@ -8,7 +8,14 @@ Este repositório distribui o Primal Bot. Para baixar o aplicativo, use os links
 
 1. Feche as janelas da versão anterior. Instale o **PrimalBot-win-Setup.exe** ou extraia o ZIP portátil completo em uma nova pasta e abra o **Primal Bot.exe** da raiz.
 2. Use o Artix Games Launcher com BattleOn para Windows x64 instalado separadamente. Se necessário, clique em **Localizar** e selecione o executável da Artix. É necessário o .NET Desktop Runtime 10 x64.
-3. Clique em **Abrir Primal Bot**. O globo ao lado da paleta alterna entre português do Brasil e inglês.
+3. A partir da v.0.8, cole a chave de acesso e clique em **Ativar**. A ativação é única e vincula a licença ao perfil atual do Windows neste computador. A validação requer internet.
+4. Clique em **Abrir Primal Bot**. O globo ao lado da paleta alterna entre português do Brasil e inglês.
+
+## Licença e renovação
+
+A contagem começa na primeira ativação. Há licenças de 1, 3, 6 ou 12 meses e uma opção permanente. Confira o tempo restante e a data de vencimento no launcher e na barra superior do Primal. Ao vencer, as sessões se encerram. Para voltar a usar, abra o launcher e ative outra chave. O código anterior não pode ser reutilizado.
+
+Novas abas e atualizações no mesmo perfil usam a licença existente. Em caso de troca de computador ou reinstalação do Windows, procure o suporte. Nunca publique sua chave no Discord. A validação usa um identificador derivado de uma chave pública do perfil. O serviço registra o plano, o final do código, o identificador do pedido se informado e os horários de emissão, ativação, vencimento e revogação. Não é necessário fornecer usuário ou senha do jogo.
 
 ## Próximas versões
 
