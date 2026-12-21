@@ -21,6 +21,8 @@ Novas abas e atualizações no mesmo perfil usam a licença existente. Em caso d
 
 O atualizador está incluído a partir da v.0.7. Quem usa uma versão anterior precisa fazer a instalação manual uma vez. Ao abrir o launcher, escolha **Atualizar agora** ou **Mais tarde** quando houver uma atualização. Você pode manter as sessões abertas enquanto baixa o pacote. Para aguardar o encerramento das abas, escolha **Ao sair** e deixe o aviso aberto ou minimizado.
 
+A partir da v.0.9, a janela do bot também verifica atualizações a cada 15 minutos. Se houver uma versão nova, clique na seta luminosa à esquerda do globo. **Cancelar** mantém as contas abertas. **Fechar e atualizar** autoriza o encerramento das contas e dos scripts desta instalação após a verificação do pacote. O launcher reinicia ao final.
+
 O Primal verifica a assinatura do catálogo e o SHA-256 do pacote de atualização. O executável ainda não tem certificado de editor do Windows. Os hashes dos downloads ficam em SHA256.txt em cada versão.
 
 As preferências e os scripts ficam no perfil do usuário do Windows. As atualizações da biblioteca de scripts são independentes. Execute somente scripts de fontes em que confia.
