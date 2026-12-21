@@ -1,12 +1,12 @@
 # Primal Bot para Windows
 
-[**Baixar instalador x64**](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest/download/PrimalBot-win-Setup.exe) · [Edição portátil](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest/download/PrimalBot-win-Portable.zip) · [Notas da versão e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest) · [Discord](https://discord.gg/muqnHHEZBK)
+[**Baixar instalador x64**](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest/download/PrimalBot-win-Setup.exe) · [Notas da versão e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest) · [Discord](https://discord.gg/muqnHHEZBK)
 
-Este repositório distribui o Primal Bot. Para baixar o aplicativo, use os links acima. Os arquivos Source code gerados pelo GitHub contêm apenas a documentação desta página.
+Este repositório distribui o Primal Bot. Para instalar o aplicativo, baixe apenas **PrimalBot-win-Setup.exe**. Os arquivos .nupkg e primal-win.json são usados pelo atualizador. Os arquivos Source code gerados pelo GitHub contêm apenas a documentação desta página.
 
 ## Primeira instalação
 
-1. Feche as janelas da versão anterior. Instale o **PrimalBot-win-Setup.exe** ou extraia o ZIP portátil completo em uma nova pasta e abra o **Primal Bot.exe** da raiz.
+1. Feche as janelas da versão anterior. Execute **PrimalBot-win-Setup.exe** e abra o Primal Bot pelo atalho criado pelo instalador.
 2. Use o Artix Games Launcher com BattleOn para Windows x64 instalado separadamente. Se necessário, clique em **Localizar** e selecione o executável da Artix. É necessário o .NET Desktop Runtime 10 x64.
 3. A partir da v.0.8, cole a chave de acesso e clique em **Ativar**. A ativação é única e vincula a licença ao perfil atual do Windows neste computador. A validação requer internet.
 4. Clique em **Abrir Primal Bot**. O globo ao lado da paleta alterna entre português do Brasil e inglês.
@@ -23,7 +23,7 @@ O atualizador está incluído a partir da v.0.7. Quem usa uma versão anterior p
 
 A partir da v.0.9, a janela do bot também verifica atualizações a cada 15 minutos. Se houver uma versão nova, clique na seta luminosa à esquerda do globo. **Cancelar** mantém as contas abertas. **Fechar e atualizar** autoriza o encerramento das contas e dos scripts desta instalação após a verificação do pacote. O launcher reinicia ao final.
 
-O Primal verifica a assinatura do catálogo e o SHA-256 do pacote de atualização. O executável ainda não tem certificado de editor do Windows. Os hashes dos downloads ficam em SHA256.txt em cada versão.
+O Primal verifica a assinatura do catálogo e o SHA-256 do pacote de atualização. O executável ainda não tem certificado de editor do Windows. Você pode conferir o hash do instalador em SHA256.txt em cada versão.
 
 As preferências e os scripts ficam no perfil do usuário do Windows. As atualizações da biblioteca de scripts são independentes. Execute somente scripts de fontes em que confia.
 
