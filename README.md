@@ -6,7 +6,7 @@ Este repositório distribui o Primal Bot. Para instalar o aplicativo, baixe apen
 
 ## Primeira instalação
 
-1. Feche as janelas da versão anterior. Execute **PrimalBot-win-Setup.exe** e abra o Primal Bot pelo atalho criado pelo instalador.
+1. Feche as janelas da versão anterior. Execute **PrimalBot-win-Setup.exe**, escolha uma pasta vazia com **Procurar** ou mantenha o destino sugerido. Clique em **Instalar** e abra o Primal Bot pelo atalho criado. Atualizações posteriores mantêm essa pasta.
 2. Use o Artix Games Launcher com BattleOn para Windows x64 instalado separadamente. Se necessário, clique em **Localizar** e selecione o executável da Artix. É necessário o .NET Desktop Runtime 10 x64.
 3. A partir da v.0.8, cole a chave de acesso e clique em **Ativar**. A ativação é única e vincula a licença ao perfil atual do Windows neste computador. A validação requer internet.
 4. Clique em **Abrir Primal Bot**. O globo ao lado da paleta alterna entre português do Brasil e inglês.
