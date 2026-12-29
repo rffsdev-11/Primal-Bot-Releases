@@ -1,6 +1,8 @@
 # Primal Bot para Windows
 
-[**Baixar instalador estável x64**](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest/download/PrimalBot-win-Setup.exe) · [Notas da versão e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest) · [Discord](https://discord.gg/muqnHHEZBK)
+[**Baixar instalador x64 da v0.20.1**](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/download/v0.20.1/PrimalBot-win-Setup.exe) · [Notas da versão e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest) · [Discord](https://discord.gg/muqnHHEZBK)
+
+**Atualize antes de ativar sua chave.** O instalador abre a v0.20.1. No launcher, selecione **Atualizar agora** e conclua a atualização para a v0.21.1 ou posterior. Quem já tem o Primal instalado pode atualizar diretamente pelo launcher ou pela seta na janela principal.
 
 Este repositório distribui o Primal Bot. Para instalar o aplicativo, baixe apenas **PrimalBot-win-Setup.exe**. Os arquivos .nupkg e primal-win.json são usados pelo atualizador. Os arquivos Source code gerados pelo GitHub contêm apenas a documentação desta página.
 
@@ -8,12 +10,14 @@ Este repositório distribui o Primal Bot. Para instalar o aplicativo, baixe apen
 
 O download e a instalação não incluem uma licença. Fale diretamente com **Lutz** pelo [Discord do Primal Bot](https://discord.gg/muqnHHEZBK) para adquirir uma chave ou solicitar um teste de 24 horas. A entrega é manual, em particular. Não envie sua senha do jogo nem publique o código.
 
-O teste começa na primeira ativação e dura 24 horas corridas, mesmo com o bot fechado. Ao vencer, a chave de teste é excluída automaticamente. Para continuar, ative uma licença paga.
+Cada computador tem direito a um teste. Use a v0.21.0 ou posterior para ativar a chave. As 24 horas começam na primeira ativação e continuam correndo com o aplicativo fechado. Com o aplicativo aberto, você recebe avisos quando restam 6 horas e 1 hora.
+
+Clique em **Adquirir licença** para abrir o Discord. Enquanto o teste estiver ativo, Lutz pode convertê-lo para um plano pago após confirmar o pagamento. O plano começa nesse momento. Clique em **Verificar** para atualizar o estado. Se o teste vencer, a chave é excluída automaticamente. Ative a chave paga no mesmo perfil para manter as configurações.
 
 ## Primeira instalação
 
 1. Feche as janelas da versão anterior. Execute **PrimalBot-win-Setup.exe**, escolha uma pasta vazia com **Procurar** ou mantenha o destino sugerido. Clique em **Instalar** e abra o Primal Bot pelo atalho criado. Atualizações posteriores mantêm essa pasta.
-2. Use o Artix Games Launcher com BattleOn para Windows x64 instalado separadamente. Se necessário, clique em **Localizar** e selecione o executável da Artix. É necessário o .NET Desktop Runtime 10 x64.
+2. Use o Artix Games Launcher com BattleOn para Windows x64 instalado separadamente. Se necessário, clique em **Localizar** e selecione o executável da Artix. A v0.21 requer Windows 10 versão 2004 ou posterior e .NET Desktop Runtime 10, ambos x64.
 3. Cole a chave que recebeu de Lutz e clique em **Ativar**. A ativação é única e vincula a licença ao perfil atual do Windows neste computador. A validação requer internet.
 4. Clique em **Abrir Primal Bot**. O globo ao lado da paleta alterna entre português do Brasil e inglês.
 
@@ -21,15 +25,17 @@ O teste começa na primeira ativação e dura 24 horas corridas, mesmo com o bot
 
 A contagem começa na primeira ativação. Há licenças de 1, 3, 6 ou 12 meses e uma opção permanente. Confira o tempo restante e a data de vencimento no launcher e na barra superior do Primal. Ao vencer, as sessões se encerram. Para renovar uma licença paga, fale com Lutz. Cada chave só pode ser ativada uma vez.
 
-Novas abas e atualizações no mesmo perfil usam a licença existente. Em caso de troca de computador ou reinstalação do Windows, procure o suporte. Nunca publique sua chave no Discord. A validação usa um identificador derivado de uma chave pública do perfil. O serviço registra o plano, o final do código, o identificador do pedido se informado e os horários de emissão, ativação, vencimento e revogação. Não é necessário fornecer usuário ou senha do jogo.
+Novas abas e atualizações no mesmo perfil usam a licença existente. Em caso de troca de computador ou reinstalação do Windows, procure o suporte. Nunca publique sua chave no Discord. A validação usa um identificador derivado de uma chave pública do perfil. O serviço registra o plano, o final do código, o identificador do pedido se informado e os horários de emissão, ativação, vencimento e revogação. O administrador pode associar o ID numérico do Discord do comprador e registrar o valor recebido. Não é necessário fornecer usuário ou senha do jogo.
+
+Na ativação, o aplicativo envia um identificador derivado do sistema Windows. O serviço mantém marcadores pseudonimizados do dispositivo e do perfil e as datas de teste e conversão após a exclusão da chave para impedir novos testes. O histórico de recusas conserva o motivo, o horário e uma referência parcial do perfil, quando disponível, por 30 dias.
 
 ## Próximas versões
 
 O atualizador está incluído a partir da v.0.7. Quem usa uma versão anterior precisa fazer a instalação manual uma vez. Ao abrir o launcher, escolha **Atualizar agora** ou **Mais tarde** quando houver uma atualização. Você pode manter as sessões abertas enquanto baixa o pacote. Para aguardar o encerramento das abas, escolha **Ao sair** e deixe o aviso aberto ou minimizado.
 
-A partir da v.0.9, a janela do bot também verifica atualizações a cada 15 minutos. Se houver uma versão nova, clique na seta luminosa à esquerda do globo. **Cancelar** mantém as contas abertas. **Fechar e atualizar** autoriza o encerramento das contas e dos scripts desta instalação após a verificação do pacote. O launcher reinicia ao final.
+A partir da v.0.9, a janela do bot também verifica atualizações a cada 15 minutos. Se houver uma versão nova, clique na seta luminosa da barra superior. **Cancelar** mantém as contas abertas. **Fechar e atualizar** autoriza o encerramento das contas e dos scripts desta instalação após a verificação do pacote. O launcher reinicia ao final.
 
-O Primal verifica a assinatura do catálogo e o SHA-256 do pacote de atualização. O executável ainda não tem certificado de editor do Windows. Você pode conferir o hash do instalador em SHA256.txt em cada versão.
+O Primal verifica a assinatura do catálogo e o SHA-256 do pacote de atualização. O executável ainda não tem certificado de editor do Windows. Confira o [SHA-256 do instalador v0.20.1](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/download/v0.20.1/SHA256.txt).
 
 As preferências e os scripts ficam no perfil do usuário do Windows. As atualizações da biblioteca de scripts são independentes. Execute somente scripts de fontes em que confia.
 
