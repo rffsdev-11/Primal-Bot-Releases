@@ -4,8 +4,6 @@
 
 Este repositório distribui o Primal Bot. Para instalar o aplicativo, baixe apenas **PrimalBot-win-Setup.exe**. Os arquivos .nupkg e primal-win.json são usados pelo atualizador. Os arquivos Source code gerados pelo GitHub contêm apenas a documentação desta página.
 
-**Para testes** · [Baixar o instalador da prévia v0.20](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/download/v0.20.0/PrimalBot-win-Setup.exe) · [Ver novidades e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/tag/v0.20.0)
-
 ## Como obter sua chave
 
 O download e a instalação não incluem uma licença. Fale diretamente com **Lutz** pelo [Discord do Primal Bot](https://discord.gg/muqnHHEZBK) para adquirir uma chave ou solicitar um teste de 24 horas. A entrega é manual, em particular. Não envie sua senha do jogo nem publique o código.
