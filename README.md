@@ -2,13 +2,13 @@
 
 [**Baixar instalador x64 da v0.20.1**](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/download/v0.20.1/PrimalBot-win-Setup.exe) · [Notas da versão e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest) · [Discord](https://discord.gg/muqnHHEZBK)
 
-**Atualize antes de ativar sua chave.** O instalador abre a v0.20.1. No launcher, selecione **Atualizar agora** e conclua a atualização para a v0.22.0 ou posterior. Quem já tem o Primal instalado pode atualizar diretamente pelo launcher ou pela seta na janela principal.
+**Atualize antes de ativar sua chave.** O instalador abre a v0.20.1. No launcher, selecione **Atualizar agora** e conclua a atualização para a v0.22.1 ou posterior. Quem já tem o Primal instalado pode atualizar diretamente pelo launcher ou pela seta na janela principal.
 
 Este repositório distribui o Primal Bot. Para instalar o aplicativo, baixe apenas **PrimalBot-win-Setup.exe**. Os arquivos .nupkg e primal-win.json são usados pelo atualizador. Os arquivos Source code gerados pelo GitHub contêm apenas a documentação desta página.
 
 ## Alertas no celular
 
-A partir da v0.22, abra **Notificações → Telegram** para vincular a conversa privada com o [@AlertsPrimalBot](https://t.me/AlertsPrimalBot). Confirme o código apenas no Primal. Escolha os eventos e use **Enviar teste**. O envio requer o Primal aberto com acesso à internet. As mensagens podem incluir nome da conta, script, duração, progresso e item. Você pode ocultar o nome da conta nos ajustes. O serviço vincula o identificador da conversa ao perfil licenciado. Para desativar os alertas, use **Desvincular Telegram** ou envie /stop ao bot.
+Na v0.22.1, clique no ícone do Telegram ao lado da casa e selecione **Telegram → Vincular Telegram** para vincular a conversa privada com o [@AlertsPrimalBot](https://t.me/AlertsPrimalBot). Escolha **Celular** para usar a câmera do telefone ou **Telegram Web** para abrir no navegador. Toque em **Iniciar**. Se a conversa abrir sem receber o código, clique em **Copiar comando** e envie o texto somente ao @AlertsPrimalBot. Confirme o código apenas no Primal. Escolha os eventos e use **Enviar teste**. O envio requer o Primal aberto com acesso à internet. As mensagens podem incluir nome da conta, script, duração, progresso e item. Você pode ocultar o nome da conta nos ajustes. O serviço vincula o identificador da conversa ao perfil licenciado. Para desativar os alertas, use **Desvincular Telegram** ou envie /stop ao bot.
 
 ## Como obter sua chave
 
