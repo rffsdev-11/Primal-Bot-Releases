@@ -2,9 +2,13 @@
 
 [**Baixar instalador x64 da v0.20.1**](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/download/v0.20.1/PrimalBot-win-Setup.exe) · [Notas da versão e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest) · [Discord](https://discord.gg/muqnHHEZBK)
 
-**Atualize antes de ativar sua chave.** O instalador abre a v0.20.1. No launcher, selecione **Atualizar agora** e conclua a atualização para a v0.21.1 ou posterior. Quem já tem o Primal instalado pode atualizar diretamente pelo launcher ou pela seta na janela principal.
+**Atualize antes de ativar sua chave.** O instalador abre a v0.20.1. No launcher, selecione **Atualizar agora** e conclua a atualização para a v0.22.0 ou posterior. Quem já tem o Primal instalado pode atualizar diretamente pelo launcher ou pela seta na janela principal.
 
 Este repositório distribui o Primal Bot. Para instalar o aplicativo, baixe apenas **PrimalBot-win-Setup.exe**. Os arquivos .nupkg e primal-win.json são usados pelo atualizador. Os arquivos Source code gerados pelo GitHub contêm apenas a documentação desta página.
+
+## Alertas no celular
+
+A partir da v0.22, abra **Notificações → Telegram** para vincular a conversa privada com o [@AlertsPrimalBot](https://t.me/AlertsPrimalBot). Confirme o código apenas no Primal. Escolha os eventos e use **Enviar teste**. O envio requer o Primal aberto com acesso à internet. As mensagens podem incluir nome da conta, script, duração, progresso e item. Você pode ocultar o nome da conta nos ajustes. O serviço vincula o identificador da conversa ao perfil licenciado. Para desativar os alertas, use **Desvincular Telegram** ou envie /stop ao bot.
 
 ## Como obter sua chave
 
@@ -17,7 +21,7 @@ Clique em **Adquirir licença** para abrir o Discord. Enquanto o teste estiver a
 ## Primeira instalação
 
 1. Feche as janelas da versão anterior. Execute **PrimalBot-win-Setup.exe**, escolha uma pasta vazia com **Procurar** ou mantenha o destino sugerido. Clique em **Instalar** e abra o Primal Bot pelo atalho criado. Atualizações posteriores mantêm essa pasta.
-2. Use o Artix Games Launcher com BattleOn para Windows x64 instalado separadamente. Se necessário, clique em **Localizar** e selecione o executável da Artix. A v0.21 requer Windows 10 versão 2004 ou posterior e .NET Desktop Runtime 10, ambos x64.
+2. Use o Artix Games Launcher com BattleOn para Windows x64 instalado separadamente. Se necessário, clique em **Localizar** e selecione o executável da Artix. A v0.22 requer Windows 10 versão 2004 ou posterior e .NET Desktop Runtime 10, ambos x64.
 3. Cole a chave que recebeu de Lutz e clique em **Ativar**. A ativação é única e vincula a licença ao perfil atual do Windows neste computador. A validação requer internet.
 4. Clique em **Abrir Primal Bot**. O globo ao lado da paleta alterna entre português do Brasil e inglês.
 
