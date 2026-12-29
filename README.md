@@ -1,19 +1,27 @@
 # Primal Bot para Windows
 
-[**Baixar instalador x64**](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest/download/PrimalBot-win-Setup.exe) · [Notas da versão e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest) · [Discord](https://discord.gg/muqnHHEZBK)
+[**Baixar instalador estável x64**](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest/download/PrimalBot-win-Setup.exe) · [Notas da versão e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/latest) · [Discord](https://discord.gg/muqnHHEZBK)
 
 Este repositório distribui o Primal Bot. Para instalar o aplicativo, baixe apenas **PrimalBot-win-Setup.exe**. Os arquivos .nupkg e primal-win.json são usados pelo atualizador. Os arquivos Source code gerados pelo GitHub contêm apenas a documentação desta página.
+
+**Para testes** · [Baixar o instalador da prévia v0.20](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/download/v0.20.0/PrimalBot-win-Setup.exe) · [Ver novidades e hashes](https://github.com/rffsdev-11/Primal-Bot-Releases/releases/tag/v0.20.0)
+
+## Como obter sua chave
+
+O download e a instalação não incluem uma licença. Fale diretamente com **Lutz** pelo [Discord do Primal Bot](https://discord.gg/muqnHHEZBK) para adquirir uma chave ou solicitar um teste de 24 horas. A entrega é manual, em particular. Não envie sua senha do jogo nem publique o código.
+
+O teste começa na primeira ativação e dura 24 horas corridas, mesmo com o bot fechado. Ao vencer, a chave de teste é excluída automaticamente. Para continuar, ative uma licença paga.
 
 ## Primeira instalação
 
 1. Feche as janelas da versão anterior. Execute **PrimalBot-win-Setup.exe**, escolha uma pasta vazia com **Procurar** ou mantenha o destino sugerido. Clique em **Instalar** e abra o Primal Bot pelo atalho criado. Atualizações posteriores mantêm essa pasta.
 2. Use o Artix Games Launcher com BattleOn para Windows x64 instalado separadamente. Se necessário, clique em **Localizar** e selecione o executável da Artix. É necessário o .NET Desktop Runtime 10 x64.
-3. A partir da v.0.8, cole a chave de acesso e clique em **Ativar**. A ativação é única e vincula a licença ao perfil atual do Windows neste computador. A validação requer internet.
+3. Cole a chave que recebeu de Lutz e clique em **Ativar**. A ativação é única e vincula a licença ao perfil atual do Windows neste computador. A validação requer internet.
 4. Clique em **Abrir Primal Bot**. O globo ao lado da paleta alterna entre português do Brasil e inglês.
 
 ## Licença e renovação
 
-A contagem começa na primeira ativação. Há licenças de 1, 3, 6 ou 12 meses e uma opção permanente. Confira o tempo restante e a data de vencimento no launcher e na barra superior do Primal. Ao vencer, as sessões se encerram. Para voltar a usar, abra o launcher e ative outra chave. O código anterior não pode ser reutilizado.
+A contagem começa na primeira ativação. Há licenças de 1, 3, 6 ou 12 meses e uma opção permanente. Confira o tempo restante e a data de vencimento no launcher e na barra superior do Primal. Ao vencer, as sessões se encerram. Para renovar uma licença paga, fale com Lutz. Cada chave só pode ser ativada uma vez.
 
 Novas abas e atualizações no mesmo perfil usam a licença existente. Em caso de troca de computador ou reinstalação do Windows, procure o suporte. Nunca publique sua chave no Discord. A validação usa um identificador derivado de uma chave pública do perfil. O serviço registra o plano, o final do código, o identificador do pedido se informado e os horários de emissão, ativação, vencimento e revogação. Não é necessário fornecer usuário ou senha do jogo.
 
